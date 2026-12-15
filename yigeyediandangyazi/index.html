@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个夜店当鸭子的自白_夜店男公关自白实录_夜间场男模工作纪实</title>
+<meta name="description" content="一个夜店当鸭子的自白，以第一人称讲述夜间场男公关的真实日常：上钟、台面规则、小费结算、职业安全与心态自处，附常见问题解答。">
+<meta name="keywords" content="一个夜店当鸭子的自白,夜店男公关,男模自白,夜场工作纪实,小费结算">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yeduyazi-zibai.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="一个夜店当鸭子的自白">
+<meta property="og:description" content="夜间场男公关的第一人称实录：上钟流程、台面规则、小费结算与职业安全。">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#1b2a4a">
+<style>
+:root{
+  --brand:#c9483a;
+  --brand-dark:#a8362a;
+  --accent:#e0a63c;
+  --ink:#1d2436;
+  --ink-soft:#4a5470;
+  --line:#d8dde8;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(29,36,54,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.01em}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--ink)}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-dark) 60%,#1b2a4a);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.9rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8ecf6;color:var(--ink);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(201,72,58,.16),transparent 65%),
+    radial-gradient(700px 400px at 92% 8%,rgba(224,166,60,.18),transparent 60%),
+    linear-gradient(160deg,#eef1f9,#f4f6fb 55%,#eceff8);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;
+  letter-spacing:.16em;color:var(--brand-dark);background:#fdeceb;
+  padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.9rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-soft);max-width:46ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.chip{
+  font-size:.8rem;background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.3rem .68rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;cursor:pointer;
+  font:inherit;font-weight:700;font-size:.92rem;padding:.7rem 1.25rem;border-radius:11px;
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(201,72,58,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.65rem .95rem;box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-soft);
+}
+.hero-badge strong{display:block;color:var(--brand-dark);font-size:1rem}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .kicker{font-size:.76rem;letter-spacing:.2em;font-weight:800;color:var(--brand-dark);text-transform:uppercase}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(29,36,54,.04);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3cbe0}
+.card h3{color:var(--ink);margin-bottom:.45rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.12em}
+
+/* ---------- story ---------- */
+.story{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:start}
+.story-main p{color:#333c52}
+.story-main p:first-of-type::first-letter{
+  float:left;font-size:3.2rem;line-height:.86;font-weight:800;color:var(--brand);
+  margin:.15rem .5rem .1rem 0;
+}
+.pullq{
+  border-left:4px solid var(--brand);background:#fdeeed;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;margin:1.4rem 0;color:var(--brand-dark);font-weight:600;
+}
+.side{display:grid;gap:1rem}
+.side img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover}
+.fact{background:#f6f8fd;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.fact h3{font-size:.95rem;margin-bottom:.7rem;letter-spacing:.08em;color:var(--brand-dark)}
+.fact ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.fact li{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;border-bottom:1px dashed var(--line);padding-bottom:.5rem}
+.fact li:last-child{border:0;padding-bottom:0}
+.fact li span:first-child{color:var(--ink-soft)}
+.fact li span:last-child{font-weight:700}
+
+/* ---------- filter / search ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;max-width:420px}
+.search-box input{
+  width:100%;font:inherit;font-size:.92rem;padding:.62rem .9rem .62rem 2.3rem;
+  border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--brand)}
+.search-box svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:1rem;height:1rem;fill:none;stroke:var(--ink-soft);stroke-width:1.8}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  font:inherit;font-size:.84rem;font-weight:600;cursor:pointer;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.34rem .8rem;border-radius:999px;transition:all .16s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.entry{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .18s ease,box-shadow .18s ease}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.entry h3{margin-bottom:.4rem}
+.entry .meta{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.08em;margin-bottom:.5rem}
+.entry p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem}
+.entry-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;border-top:1px dashed var(--line);padding-top:.8rem}
+.mini{
+  font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;background:#f3f5fa;
+  border:1px solid var(--line);color:var(--ink-soft);border-radius:9px;padding:.36rem .72rem;
+  transition:all .16s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:#fdeeed}
+.mini:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mini.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.saved{background:var(--accent);border-color:var(--accent);color:#3a2a05}
+.empty{display:none;text-align:center;color:var(--ink-soft);font-size:.92rem;padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+.empty.show{display:block}
+
+/* ---------- rules ---------- */
+.rules{background:linear-gradient(180deg,#fff,#f4f6fb)}
+.rule-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.rule{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.15rem}
+.rule h3{font-size:1.02rem;margin-bottom:.4rem}
+.rule p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-btn{
+  width:100%;text-align:left;font:inherit;font-weight:700;font-size:.98rem;color:var(--ink);
+  background:#fff;border:0;padding:1rem 1.1rem;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;cursor:pointer;
+}
+.faq-btn:hover{background:#f6f8fd}
+.faq-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-btn .plus{font-size:1.2rem;color:var(--brand);line-height:1;transition:transform .2s ease}
+.faq-btn[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .24s ease}
+.faq-panel>div{overflow:hidden}
+.faq-panel.open{grid-template-rows:1fr}
+.faq-panel p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.93rem}
+
+/* ---------- comments ---------- */
+.comments{background:#fff}
+.comment{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin-bottom:.8rem}
+.comment .who{font-weight:700;font-size:.92rem}
+.comment .when{font-size:.76rem;color:var(--ink-soft);margin-left:.5rem;font-weight:500}
+.comment p{font-size:.92rem;color:var(--ink-soft);margin:.5rem 0 .7rem}
+.comment-form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.comment-form input,.comment-form textarea{
+  font:inherit;font-size:.9rem;padding:.6rem .85rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);width:100%;
+}
+.comment-form input:focus,.comment-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--brand)}
+.comment-form .row{display:flex;gap:.6rem;width:100%;flex-wrap:wrap}
+.comment-form .row input{flex:1 1 160px}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1b2a4a;color:#c8d2e6;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.08em}
+.site-footer a{color:#c8d2e6}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-brand p{font-size:.9rem;color:#9fadc8;max-width:40ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8d9bb8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- floating ---------- */
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(201,72,58,.35);opacity:0;pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+.top-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1b2a4a;color:#fff;font-size:.88rem;font-weight:600;
+  padding:.7rem 1.2rem;border-radius:11px;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,42,.55);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .2s ease;z-index:90;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(20,26,42,.3);transform:translateY(12px);transition:transform .2s ease;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{margin-bottom:.6rem}
+.modal-card p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{margin-top:1rem;width:100%;justify-content:center}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-visual{max-width:620px}
+  .story-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.2rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:1rem;display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一个夜店当鸭子的自白 首页">
+      <span class="mark" aria-hidden="true">夜</span>
+      <span>一个夜店当鸭子的自白<small>YEDIAN YAZI · ZIBAI</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">自白</a></li>
+        <li><a href="#shift">上钟</a></li>
+        <li><a href="#records">实录</a></li>
+        <li><a href="#rules">规矩</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#talk">留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">第一人称 · 夜间场纪实</span>
+        <h1>一个夜店当鸭子的<em>自白</em></h1>
+        <p class="hero-lead">我把这行写下来，不是为了煽情，也不是为了炫耀。夜场的光很亮，可灯下的人常常忘了自己站在哪一层台阶上。这份自白，先交代我为什么入行，再交代我每天几点出门、几点收工、钱怎么算、人怎么散。</p>
+        <div class="hero-meta">
+          <span class="chip">夜间场男公关</span>
+          <span class="chip">上钟流程</span>
+          <span class="chip">小费结算</span>
+          <span class="chip">职业安全</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">开始读自白</a>
+          <a class="btn btn-ghost" href="#records">看上钟实录</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1566737236500-c8ac43014a67?auto=format&fit=crop&w=1100&q=70" alt="夜店吧台灯光下的夜间场男公关工作环境" loading="eager" width="1100" height="825">
+        <div class="hero-badge"><strong>21:40</strong>第一班到岗，换衬衫、喷淡香、看当天台面安排。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Self-Statement</span>
+        <h2>我为什么写下这份自白</h2>
+        <p>一个夜店当鸭子的自白，最怕写成两种样子：一种是卖惨，一种是吹牛。我尽量两种都避开，只把我经历过的流程、数字和心情摊开。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-main">
+          <p>入行的开始很普通。2019 年我在城南一家酒吧做散台服务，月薪到手四千出头，交完房租就所剩无几。一个跑场的老同事问我，愿不愿意换到内场，客人给小费，按台算钱。我问了一句“要做什么”，他说“陪坐、倒酒、说话、别失礼”，我当天晚上就穿了件干净衬衫去试台。</p>
+          <p>第一晚我什么都不会。站在走廊里不敢进包厢，领班替我推开第一条门缝，说“哥几个，我叫阿泽”。我进去之后只是点头，倒酒的手一直在抖。那晚我拿了三百块小费，回到出租屋躺到天亮才睡着。那一刻我知道，这门工作不难在人身上，难在心上。</p>
+          <div class="pullq">“夜场卖的从来不是酒，是那两个小时里被人认真对待的感觉。”</div>
+          <p>后来我慢慢知道，所谓“一个夜店当鸭子的自白”，其实是一份关于边界的自白。哪一杯必须敬，哪一句只能笑，哪一种邀请要当场拒绝，哪一段关系不能在散台之后继续——这些都没有写在员工手册里，只能靠一次次试错学会。学会之后，人反而轻松了：你不是来把自己交出去的，你是来做一份需要表情管理、需要体力、需要清醒的服务工作。</p>
+          <p>我在这个位置待了四年多，从散台陪坐做到固定台，从不懂拒绝做到能平静地把话说清楚。收入确实比从前高，代价是作息颠倒、朋友变少、逢年过节总在车上过。我愿意把这些写出来，因为我自己刚入行时，网上几乎找不到一篇说得清楚、不带猎奇腔调的自白。</p>
+        </div>
+        <aside class="side">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=70" alt="夜间场男公关在更衣室整理衬衫与领带的准备环节" loading="lazy" width="900" height="563">
+          <div class="fact">
+            <h3>一份自白的底账</h3>
+            <ul>
+              <li><span>入行年份</span><span>2019</span></li>
+              <li><span>在岗时长</span><span>4 年 8 个月</span></li>
+              <li><span>常规到岗</span><span>21:30</span></li>
+              <li><span>常规收工</span><span>次日 02:00</span></li>
+              <li><span>固定台周期</span><span>每月 20 天</span></li>
+              <li><span>小费方式</span><span>当日现结</span></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="shift">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">One Night</span>
+        <h2>一整晚的上钟流程</h2>
+        <p>夜场的时间不是按小时走的，是按“台”走的。一场夜里通常跑三到四台，每一台都要重新整理自己一次。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>21:30 到岗与例会</h3>
+          <p>签到、交手机前先看一眼家里有没有消息、领班报当晚包厢与散台数量。例会一般五分钟，说三件事：哪个房间人事已定、哪几桌客人已经来过多次、今晚谁陪主台。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>22:00 第一台</h3>
+          <p>开门迎客，先递热毛巾再问口味，酒单不主动推最贵的，客人反而更信任你。前十分钟基本不谈价钱，只谈今晚想怎么玩，把气氛垫起来。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>23:30 中场轮换</h3>
+          <p>一台结束或客人转场，回到走廊等叫号。这半小时最耗人：要把上一位客人的称呼、禁忌、喜欢的酒记清楚，不能带进下一位的对话里。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>01:00 主台与加时</h3>
+          <p>主台客人往往愿意加时，这时候能否稳住场面就看经验。要记得提前说清加时怎么算，避免散场时算账吵起来，那是最不体面的场面。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>02:20 结算离场</h3>
+          <p>小费当日现结，签单、对台号、微信或现金。我不习惯留客人的联系方式，除非对方确实只是当朋友处，这一条让我少掉绝大多数麻烦。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>03:00 回家</h3>
+          <p>出门口先走两百米再叫车，衣服换掉、香水洗掉，到家先喝一大杯水。第二天自然醒，把作息往前挪，这是让自己不崩掉的关键动作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="records">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Records</span>
+        <h2>上钟实录与台面切片</h2>
+        <p>下面这些片段来自我的记录本，按内容打了标签。可以用搜索框过滤，也可以点标签筛选。每一条都只是普通的一晚。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box">
+          <span class="skip">搜索实录</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input type="search" id="searchInput" placeholder="搜索关键词：小费、包厢、拒绝、安全……" aria-label="搜索实录内容">
+        </label>
+        <div class="tags" role="group" aria-label="标签筛选">
+          <button class="tag" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="小费" aria-pressed="false">小费</button>
+          <button class="tag" type="button" data-tag="包厢" aria-pressed="false">包厢</button>
+          <button class="tag" type="button" data-tag="拒绝" aria-pressed="false">拒绝</button>
+          <button class="tag" type="button" data-tag="安全" aria-pressed="false">安全</button>
+        </div>
+      </div>
+
+      <div class="entries" id="entries">
+        <article class="entry" data-tags="小费" data-title="第一晚的小费结算">
+          <div class="meta">小费 · 入行第一周</div>
+          <h3>三百块与一张手写纸条</h3>
+          <p>第一晚散台客人给了三张纸币，压在酒杯下面，还留了一张纸条写着“小伙子挺有礼貌”。那是我第一次意识到，态度在这行能直接换成钱，而且比酒更贵。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">27</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button" data-url="https://www.yeduyazi-zibai.example/#records">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="包厢" data-title="包厢里如何开场">
+          <div class="meta">包厢 · 门槛</div>
+          <h3>第一句话决定整台走向</h3>
+          <p>我进包厢第一句从来不是“老板好”，而是先问“今晚想安静聊还是热闹一点”。客人被问过一次，场地气氛就会自然松下来，后面倒酒、点歌都不会别扭。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">41</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button" data-url="https://www.yeduyazi-zibai.example/#records">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="拒绝 安全" data-title="第一次当场拒绝">
+          <div class="meta">拒绝 · 安全</div>
+          <h3>把话说清楚不算失礼</h3>
+          <p>第三个月遇到一位客人要带我去酒店，我当场说“我这份工作只在店里，出了门就不做了”。话说得不重，客人反而笑了，说“你倒是实在”，那台小费照给。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">63</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button" data-url="https://www.yeduyazi-zibai.example/#records">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="小费 包厢" data-title="加时怎么算清">
+          <div class="meta">小费 · 算账</div>
+          <h3>提前一句话，省掉一场争吵</h3>
+          <p>凌晨一点半我会主动说清楚加时计费方式，不遮不掩。把账摆在明处之后，客人反而更愿意留下，因为没人喜欢在散场时被一笔糊涂账堵在门口。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">35</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button" data-url="https://www.yeduyazi-zibai.example/#records">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="安全" data-title="回家路上的两条规矩">
+          <div class="meta">安全 · 离场</div>
+          <h3>先走两百米，再叫车</h3>
+          <p>我不在门口上车，也不跟客人同车。出店先走一段路，让身体从那种高音量、高酒精的环境里退出来。到家回一条消息给同组同事，算是彼此的安全确认。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">52</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button" data-url="https://www.yeduyazi-zibai.example/#records">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="拒绝 包厢" data-title="陪坐不等于陪喝">
+          <div class="meta">拒绝 · 台面</div>
+          <h3>酒可以敬，胃要留给自己</h3>
+          <p>我固定用它挡住劝酒：先敬三杯，然后换成气泡水，说“我再喝就讲不出好话了”。能被理解的人，本来就值得你好好陪一场。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">48</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button" data-url="https://www.yeduyazi-zibai.example/#records">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到符合条件的实录，换个关键词或点“全部”看看。</p>
+    </div>
+  </section>
+
+  <section id="rules" class="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Boundaries</span>
+        <h2>我给自己定的六条规矩</h2>
+        <p>一个夜店当鸭子的自白里，比收入更值得写的是规矩。规矩立在前面，人就不会在夜里散架。</p>
+      </div>
+      <div class="rule-list">
+        <article class="rule">
+          <h3>只在店里，不接私单</h3>
+          <p>所有服务在场地内完成、在场内结算。出了门，我不是谁的人，这条守住了，风险降一大半。</p>
+        </article>
+        <article class="rule">
+          <h3>账目当场说清</h3>
+          <p>小费、加时、点单在开始时说明，散场时不追讨。宁可少赚一点，也不做最后一次糊涂账。</p>
+        </article>
+        <article class="rule">
+          <h3>不碰客人的私事</h3>
+          <p>包厢里听到的话留在包厢里，不出门不复述。愿意听的人多，愿意保密的人少，这行的口碑就靠后者。</p>
+        </article>
+        <article class="rule">
+          <h3>身体优先，酒量其次</h3>
+          <p>有固定的挡酒话术、有固定的兑水比例、有固定的界限：到了第二场一定换软饮，哪怕小费少一点。</p>
+        </article>
+        <article class="rule">
+          <h3>不打扰，也不被拉扯</h3>
+          <p>不加私人联系方式、不接受转账以外的私下约定。距离感不是冷，是把关系放回它该在的格子里。</p>
+        </article>
+        <article class="rule">
+          <h3>留一条回到白天的路</h3>
+          <p>我白天学了剪辑，每周接两个小单。夜场可以是台阶，但台阶不能是唯一出口，这是我给自己留的转身余地。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答</h2>
+        <p>以下问题来自我四年多里被问得最多的几句，按原话整理。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">做这行需要什么条件？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><div><p>外形过得去、说话不慌、能坐满一场不冷场，这是底线。真正决定能不能做久的是体力、记性和边界感：记得住上一台客人的禁忌，忍得住被劝酒，说得出拒绝的话。</p></div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">收入到底怎么算？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><div><p>通常是底薪加台面小费，部分场地有点单提成。小费当日现结，旺季和淡季差别很大。我不建议把某一晚的高收入当成常态来规划生活，月均才是可信的数字。</p></div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">会不会早晚要越过那条线？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><div><p>会有人试探，但越不越线取决于你，不取决于客人。把话说在第一次，比第三次再拒绝要省力得多；说清楚之后还能留下来的客人，才是能长期坐台的人。</p></div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">家人朋友知道吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><div><p>我母亲知道我在夜场做服务，但不知道细节。对朋友我通常说“夜间场工作”。不必向所有人交代，但心里要有一条清楚的自我说明，不然人会先被自己说服乱掉。</p></div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">做久了最怕什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><div><p>最怕的不是喝多，是作息和情绪都跟着夜里走，白天醒来不知道自己在忙什么。所以我会固定白天做点与夜场无关的事，把生活的重心分出一半。</p></div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button" aria-expanded="false">新人第一天该注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><div><p>穿干净、少说多听、不抢主台、不承诺你做不到的事。第一晚拿多少小费根本不重要，重要的是让同组的人愿意带你第二晚。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2>读完之后他们说</h2>
+        <p>这里放几条让我记得住的回应，也欢迎你留下自己的问题。</p>
+      </div>
+
+      <div class="comment">
+        <span class="who">阿哲的同行</span><span class="when">2026-11-18</span>
+        <p>“把账当场说清”这一条我特别认。我们那行九成的争执都发生在散场算账的时候，提前一句话能省掉整晚的火气。</p>
+        <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">18</span></button>
+      </div>
+      <div class="comment">
+        <span class="who">楼下便利店老板</span><span class="when">2026-11-26</span>
+        <p>我见过太多凌晨三点坐在店门口吃泡面的人。这篇自白里那句“先走两百米再叫车”，我打算贴在收银台旁边。</p>
+        <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">24</span></button>
+      </div>
+      <div class="comment">
+        <span class="who">刚入行三个月的小周</span><span class="when">2026-12-01</span>
+        <p>看完最难的是“不接私单”那一条。我总怕拒绝就少一个客人，原来真正留得住的是会尊重边界的人。</p>
+        <button class="mini like" type="button" aria-pressed="false">♡ 有用 <span class="count">31</span></button>
+      </div>
+
+      <form class="comment-form" id="commentForm">
+        <div class="row">
+          <input type="text" id="cName" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="email" id="cMail" placeholder="邮箱（不公开）" aria-label="邮箱" required>
+        </div>
+        <textarea id="cText" rows="3" placeholder="说说你的想法或想问的问题……" aria-label="留言内容" required></textarea>
+        <div class="row">
+          <button class="btn btn-primary" type="submit">发表留言</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享这篇自白</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>一个夜店当鸭子的自白</h3>
+        <p>一份关于夜间场男公关的第一人称纪实：上钟流程、台面规则、小费结算与职业安全，写给正在犹豫的人和正在里面的人。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">自白</a></li>
+          <li><a href="#shift">上钟流程</a></li>
+          <li><a href="#records">上钟实录</a></li>
+          <li><a href="#rules">六条规矩</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#records">夜场小费结算</a></li>
+          <li><a href="#records">包厢陪坐礼仪</a></li>
+          <li><a href="#rules">夜间工作安全</a></li>
+          <li><a href="#talk">同行留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一个夜店当鸭子的自白 · 内容为第一人称纪实写作</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">分享这篇自白</h3>
+    <p id="modalBody">把链接发给需要的人：复制下面的地址即可。夜场不是轻松的选择，读清楚再决定。</p>
+    <input type="text" id="modalLink" value="https://www.yeduyazi-zibai.example/" readonly aria-label="分享链接" style="width:100%;font:inherit;padding:.6rem .8rem;border:1px solid #d8dde8;border-radius:10px;margin-bottom:.4rem">
+    <button class="btn btn-ghost modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.yeduyazi-zibai.example/#website",
+      "url": "https://www.yeduyazi-zibai.example/",
+      "name": "一个夜店当鸭子的自白",
+      "description": "夜店男公关第一人称纪实：上钟流程、台面规则、小费结算与职业安全。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.yeduyazi-zibai.example/#article",
+      "headline": "一个夜店当鸭子的自白",
+      "description": "一个夜店当鸭子的自白，讲述夜间场男公关的上钟流程、小费结算、拒绝技巧与职业安全。",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "zh-CN",
+      "author": {"@type": "Person", "name": "阿泽"},
+      "publisher": {"@id": "https://www.yeduyazi-zibai.example/#website"},
+      "mainEntityOfPage": "https://www.yeduyazi-zibai.example/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.yeduyazi-zibai.example/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "做这行需要什么条件？", "acceptedAnswer": {"@type": "Answer", "text": "外形过得去、说话不慌、能坐满一场不冷场是底线；真正决定能不能做久的是体力、记性与边界感。"}},
+        {"@type": "Question", "name": "收入到底怎么算？", "acceptedAnswer": {"@type": "Answer", "text": "通常为底薪加台面小费，部分场地有点单提成；小费当日现结，月均水平比某一晚的高收入更可信。"}},
+        {"@type": "Question", "name": "会不会早晚要越过那条线？", "acceptedAnswer": {"@type": "Answer", "text": "越不越线取决于本人而非客人，把话说在第一次比反复拒绝更省力。"}},
+        {"@type": "Question", "name": "新人第一天该注意什么？", "acceptedAnswer": {"@type": "Answer", "text": "穿干净、少说多听、不抢主台、不承诺做不到的事，让同组的人愿意带你第二晚。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var onScroll = function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+    var tb = document.getElementById('topBtn');
+    tb.classList.toggle('show', window.scrollY > 500);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy');
+    if(!btn) return;
+    var url = btn.getAttribute('data-url') || location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }catch(err){ toast('复制失败，请手动复制地址'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      var countEl = like.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      like.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      like.classList.toggle('liked', !pressed);
+      countEl.textContent = pressed ? n - 1 : n + 1;
+      like.firstChild.nodeValue = pressed ? '♡ 有用 ' : '♥ 已赞 ';
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var sp = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', sp ? 'false' : 'true');
+      save.classList.toggle('saved', !sp);
+      save.textContent = sp ? '☆ 收藏' : '★ 已收藏';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entries .entry'));
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(el){
+      var tags = (el.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (el.textContent + ' ' + el.getAttribute('data-title')).toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.classList.toggle('show', shown === 0);
+  }
+
+  tagBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      activeTag = b.getAttribute('data-tag');
+      tagBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 评论发表 */
+  var form = document.getElementById('commentForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim() || '匿名读者';
+    var text = document.getElementById('cText').value.trim();
+    if(!text){ toast('请先写下留言内容'); return; }
+    var box = document.createElement('div');
+    box.className = 'comment';
+    var who = document.createElement('span');
+    who.className = 'who'; who.textContent = name;
+    var when = document.createElement('span');
+    when.className = 'when'; when.textContent = '刚刚';
+    var p = document.createElement('p'); p.textContent = text;
+    var likeBtn = document.createElement('button');
+    likeBtn.className = 'mini like';
+    likeBtn.type = 'button';
+    likeBtn.setAttribute('aria-pressed','false');
+    likeBtn.appendChild(document.createTextNode('♡ 有用 '));
+    var c = document.createElement('span');
+    c.className = 'count'; c.textContent = '1';
+    likeBtn.appendChild(c);
+    box.appendChild(who); box.appendChild(when);
+    box.appendChild(p); box.appendChild(likeBtn);
+    var list = form.parentNode;
+    list.insertBefore(box, form);
+    form.reset();
+    toast('留言已发布，感谢分享');
+  });
+
+  /* 分享弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    var linkInput = document.getElementById('modalLink');
+    linkInput.focus();
+    linkInput.select();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+})();
+</script>
+</body>
+                                                                            </html>
