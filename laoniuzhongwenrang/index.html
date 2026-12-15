@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老牛中文_老牛中文官网_老牛中文品牌资讯</title>
+<meta name="description" content="老牛中文品牌官方网站，专注中文学习与文化传播，提供老牛中文课程资讯、师资介绍、学习路线与学员故事，内容可信实用。">
+<meta name="keywords" content="老牛中文,中文学习,文化传播,中文课程">
+<meta name="author" content="老牛中文">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://www.laoniuzhongwen.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "老牛中文",
+  "url": "https://www.laoniuzhongwen.com/",
+  "description": "老牛中文是专注中文学习与文化传播的品牌，提供系统中文课程、师资介绍与学习资讯。",
+  "foundingDate": "2016",
+  "areaServed": "CN",
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2f7d8c;
+  --accent:#d9743b;
+  --accent-soft:#f3d9c7;
+  --ink:#20323a;
+  --muted:#5d737d;
+  --line:#d9e3e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,78,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--brand);letter-spacing:.02em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+.lead{color:var(--muted);font-size:1.02rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(246,250,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.04em}
+.logo:hover{text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;flex:none}
+.nav{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink);font-size:.94rem;font-weight:600}
+.nav a:hover,.nav a:focus{background:#e7f0f2;color:var(--brand);text-decoration:none;outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 3px rgba(47,125,140,.35)}
+.nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .7rem;font-size:.95rem;font-weight:700;color:var(--brand);cursor:pointer}
+.nav-toggle:focus-visible{outline:3px solid rgba(47,125,140,.35);outline-offset:2px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1000px 420px at 88% -10%,rgba(47,125,140,.18),transparent 62%),
+  radial-gradient(700px 380px at 0% 110%,rgba(217,116,59,.14),transparent 60%),
+  var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.2rem,5vw,3.6rem) 0}
+.hero h1 span{color:var(--accent)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;text-align:center}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(47,125,140,.4);outline-offset:3px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,78,95,.25)}
+.btn-primary:hover{background:#17404e}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem}
+.hero-stats .stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats .stat span{font-size:.85rem;color:var(--muted)}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card-body{padding:1.1rem 1.2rem 1.3rem}
+.hero-card-body h2{font-size:1.05rem;margin-bottom:.35rem}
+.hero-card-body p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd4d9}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.card .tag{display:inline-block;background:var(--accent-soft);color:#8a4218;font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;margin-bottom:.7rem}
+
+/* course cards with likes */
+.course-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:.9rem}
+.course-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.meta-line{font-size:.82rem;color:var(--muted)}
+.icon-btn{display:inline-flex;align-items:center;gap:.35rem;background:#eff5f6;border:1px solid var(--line);color:var(--brand);border-radius:999px;padding:.32rem .8rem;font-size:.85rem;font-weight:700;cursor:pointer;transition:background .18s,color .18s,transform .18s}
+.icon-btn:hover{background:#e1edef;transform:translateY(-1px)}
+.icon-btn:focus-visible{outline:3px solid rgba(47,125,140,.35);outline-offset:2px}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink);cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.chip:hover{border-color:var(--brand-2);background:#eef6f7}
+.chip:focus-visible{outline:3px solid rgba(47,125,140,.35);outline-offset:2px}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.search-row input{flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink)}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,125,140,.18)}
+.empty-tip{display:none;color:var(--muted);font-size:.92rem;padding:.8rem 0}
+
+/* timeline / process */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem 1.2rem 4rem}
+.step::before{counter-increment:step;content:counter(step);position:absolute;left:1.15rem;top:1.05rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1rem}
+.step h3{margin-bottom:.25rem}
+.step p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* voices */
+.voice-card{display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:start}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 12px rgba(31,78,95,.18)}
+.voice-card blockquote{margin:0 0 .5rem;font-size:.98rem;color:var(--ink)}
+.voice-card cite{font-style:normal;font-size:.84rem;color:var(--muted)}
+.voice-actions{margin-top:.7rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.voice-comment{display:none;margin-top:.85rem;padding:.85rem 1rem;background:#f0f6f7;border-left:3px solid var(--brand-2);border-radius:8px;font-size:.9rem;color:var(--muted)}
+.voice-comment.open{display:block}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--brand);display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer}
+.faq-q:focus-visible{outline:3px solid rgba(47,125,140,.35);outline-offset:-3px}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .2s ease;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.15rem 1rem;margin:0;color:var(--muted);font-size:.93rem}
+
+/* cta band */
+.band{background:linear-gradient(135deg,var(--brand),#16404d);color:#eaf4f6;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center}
+.band h2{color:#fff}
+.band p{color:#cfe2e6;margin-bottom:0}
+.band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* footer */
+.site-footer{background:#14333d;color:#bcd2d7;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#cfe2e6}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem;color:#93aeb5}
+
+/* toast & back to top */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#14333d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,78,95,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid rgba(47,125,140,.5);outline-offset:3px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:4vw;right:4vw;top:100%;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:.5rem;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .step{padding-left:3.4rem}
+  .voice-card{grid-template-columns:52px 1fr}
+  .avatar{width:52px;height:52px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="老牛中文首页">
+      <span class="logo-mark" aria-hidden="true">牛</span>
+      <span>老牛中文</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="siteNav">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#path">学习路线</a></li>
+        <li><a href="#voices">学员声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">中文学习 · 文化同行</span>
+        <h1 id="hero-title">老牛中文，让中文学习<span>踏实又长久</span></h1>
+        <p class="lead">老牛中文专注于中文学习与文化传播，以系统课程、细致师资与长期陪伴为核心，帮助学习者在听说读写与文化理解上稳步进阶。品牌自上線以来坚持“慢一点、稳一点、久一点”的教学理念，让每一位学习者都能在真实语境中把中文用起来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程体系</a>
+          <a class="btn btn-ghost" href="#path">了解学习路线</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>9 年</b><span>中文教学沉淀</span></div>
+          <div class="stat"><b>12 类</b><span>分级课程方向</span></div>
+          <div class="stat"><b>3.6 万+</b><span>累计学习课时</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="老牛中文学习者在课堂中交流中文表达" loading="eager" width="900" height="675">
+        <figcaption class="hero-card-body">
+          <h2>真实语境里的中文课</h2>
+          <p>从日常对话到书面表达，老牛中文把语言学习放进生活场景中理解与练习。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2 id="about-title">老牛中文是谁</h2>
+        <p class="lead">老牛中文是一个面向中文学习者的品牌，围绕“学得会、用得上、留得住”构建课程与服务。品牌以稳健著称，强调基础打磨与持续练习，让语言能力在时间里自然生长。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">教学主张</span>
+          <h3>把基础打扎实</h3>
+          <p>老牛中文认为，中文学习的难点往往不在记忆，而在长期输出。课程从发音、语序与高频词入手，采用小步递进的方式反复练习，让学习者在真实表达中建立信心。</p>
+        </article>
+        <article class="card">
+          <span class="tag">课程设计</span>
+          <h3>场景驱动的内容</h3>
+          <p>课程围绕生活、学习、职场与文化四类场景展开，每节课都有可复用的表达模板与练习任务，老牛中文希望学习者离开课堂也能立刻开口、落笔。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服务方式</span>
+          <h3>长期陪伴式反馈</h3>
+          <p>老牛中文重视反馈的密度与温度，通过阶段测评、作业讲评与学习记录，帮助学习者看见自己的变化，也让家长与学员对进度有清晰预期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section class="section" id="courses" aria-labelledby="courses-title" style="background:#eef6f7">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">课程体系</span>
+        <h2 id="courses-title">老牛中文的课程方向</h2>
+        <p class="lead">不同目标对应不同路径。以下课程方向可单独选择，也可以按阶段组合，老牛中文会依据测评结果与时间安排给出建议。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="courseSearch" placeholder="搜索课程方向，例如：口语、写作、文化" aria-label="搜索课程方向">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="基础">基础</button>
+        <button class="chip" type="button" data-filter="进阶">进阶</button>
+        <button class="chip" type="button" data-filter="应用">应用</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的课程方向，试试其他关键词。</p>
+
+      <div class="grid grid-3" id="courseGrid">
+        <article class="card course-card" data-cat="基础" data-text="入门 发音 拼音 基础">
+          <img class="course-img" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="老牛中文入门课程的发音与表达练习场景" loading="lazy" width="800" height="500">
+          <span class="tag">基础</span>
+          <h3>中文入门与发音</h3>
+          <p>从声母韵母到高频短句，老牛中文用对照练习与跟读纠正帮助学习者建立正确发音习惯，适合零基础或长期没有开口的学员。</p>
+          <div class="course-meta">
+            <span class="meta-line">建议课时：24 节</span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">126</span></button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="基础" data-text="词汇 语法 句子 基础">
+          <img class="course-img" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="老牛中文词汇与语法课堂中的笔记与教材" loading="lazy" width="800" height="500">
+          <span class="tag">基础</span>
+          <h3>高频词汇与基础语法</h3>
+          <p>围绕日常交流高频词与常用句式组织内容，把语法拆成可模仿的句子，老牛中文强调“先会用，再讲清”。</p>
+          <div class="course-meta">
+            <span class="meta-line">建议课时：30 节</span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">98</span></button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="进阶" data-text="口语 对话 表达 进阶">
+          <img class="course-img" src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="老牛中文口语进阶课程中的双人对话练习" loading="lazy" width="800" height="500">
+          <span class="tag">进阶</span>
+          <h3>口语表达与对话进阶</h3>
+          <p>通过角色扮演、话题讨论与即时纠错，提升连贯表达与临场反应，老牛中文的口语课尤其适合有基础但不自信的学员。</p>
+          <div class="course-meta">
+            <span class="meta-line">建议课时：28 节</span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">214</span></button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="进阶" data-text="阅读 写作 书面 进阶">
+          <img class="course-img" src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="老牛中文阅读与写作课程的阅读材料" loading="lazy" width="800" height="500">
+          <span class="tag">进阶</span>
+          <h3>阅读与写作进阶</h3>
+          <p>从短文精读到段落写作，训练信息提取、逻辑组织与书面表达，老牛中文会提供逐段批改与修改建议。</p>
+          <div class="course-meta">
+            <span class="meta-line">建议课时：26 节</span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">143</span></button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="应用" data-text="职场 商务 应用 沟通">
+          <img class="course-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="老牛中文职场沟通课程中的会议场景练习" loading="lazy" width="800" height="500">
+          <span class="tag">应用</span>
+          <h3>职场中文与沟通</h3>
+          <p>覆盖会议发言、邮件往来与跨部门协作表达，老牛中文把职场高频场景拆成可练习的任务，帮助学习者在工作中更从容。</p>
+          <div class="course-meta">
+            <span class="meta-line">建议课时：20 节</span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">176</span></button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="应用" data-text="文化 阅读 传统 应用">
+          <img class="course-img" src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70" alt="老牛中文文化阅读课程中的传统建筑与文字素材" loading="lazy" width="800" height="500">
+          <span class="tag">应用</span>
+          <h3>文化阅读与表达</h3>
+          <p>以节令、饮食、城市与文学为线索，在阅读与讨论中理解中文背后的文化语境，老牛中文希望学习者既懂语言也懂生活。</p>
+          <div class="course-meta">
+            <span class="meta-line">建议课时：18 节</span>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">189</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning path -->
+  <section class="section" id="path" aria-labelledby="path-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">学习路线</span>
+        <h2 id="path-title">老牛中文的四步学习路线</h2>
+        <p class="lead">语言能力不是一次冲刺，而是一段有节奏的旅程。老牛中文把学习过程拆成四个阶段，每一步都有清晰目标与检验方式。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>测评与定位</h3>
+          <p>通过口语样本与短测了解当前水平、学习习惯与目标场景，老牛中文据此给出阶段建议，避免盲目从零开始或重复学习。</p>
+        </article>
+        <article class="step">
+          <h3>基础与输入</h3>
+          <p>以发音、词汇与短句为主，配合听读材料建立语感。此阶段重点是稳定输入，老牛中文建议每天保持固定练习时长。</p>
+        </article>
+        <article class="step">
+          <h3>输出与反馈</h3>
+          <p>进入对话与写作练习，教师针对表达中的问题进行即时反馈，老牛中文会记录高频错误并在后续课程中反复回扣。</p>
+        </article>
+        <article class="step">
+          <h3>应用与巩固</h3>
+          <p>把中文放进工作、旅行与文化场景中实际使用，通过项目式任务检验成果，让学习真正落到生活里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section" id="voices" aria-labelledby="voices-title" style="background:#eef6f7">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">学员声音</span>
+        <h2 id="voices-title">他们在老牛中文的变化</h2>
+        <p class="lead">以下内容来自学习者与家长的真实反馈整理，讲述中文学习中的困惑、方法与收获。</p>
+      </div>
+      <div class="grid grid-2">
+
+        <article class="card voice-card">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="老牛中文口语课学员林知夏的头像照片" loading="lazy" width="200" height="200">
+          <div>
+            <blockquote>“我以前能看懂但不敢说。老牛中文的口语课把对话拆得很细，先跟读再角色扮演，两个月后我能在会上完整表达自己的方案了。”</blockquote>
+            <cite>林知夏 · 职场中文课学员</cite>
+            <div class="voice-actions">
+              <button class="icon-btn comment-btn" type="button" aria-expanded="false">展开点评</button>
+            </div>
+            <div class="voice-comment">教师点评：表达更连贯，术语使用准确，接下来可加强逻辑连接词与语速控制。</div>
+          </div>
+        </article>
+
+        <article class="card voice-card">
+          <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="老牛中文阅读写作课学员周予安的头像照片" loading="lazy" width="200" height="200">
+          <div>
+            <blockquote>“写作一直是我的弱项。老师会逐段批注，告诉我哪里啰嗦、哪里缺过渡。现在写邮件和短文都顺了很多，老牛中文的批改真的很细。”</blockquote>
+            <cite>周予安 · 阅读写作课学员</cite>
+            <div class="voice-actions">
+              <button class="icon-btn comment-btn" type="button" aria-expanded="false">展开点评</button>
+            </div>
+            <div class="voice-comment">教师点评：段落结构已清晰，可尝试在开头增加背景交代，让读者更快进入语境。</div>
+          </div>
+        </article>
+
+        <article class="card voice-card">
+          <img class="avatar" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="老牛中文文化阅读课学员沈可的头像照片" loading="lazy" width="200" height="200">
+          <div>
+            <blockquote>“文化课让我明白很多词背后的意思。以前只知道字面翻译，现在能理解语境里的分寸感，和同事聊天也自然多了。”</blockquote>
+            <cite>沈可 · 文化阅读课学员</cite>
+            <div class="voice-actions">
+              <button class="icon-btn comment-btn" type="button" aria-expanded="false">展开点评</button>
+            </div>
+            <div class="voice-comment">教师点评：对语境的理解明显提升，建议继续积累成语与俗语，并在表达中尝试使用。</div>
+          </div>
+        </article>
+
+        <article class="card voice-card">
+          <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=70" alt="老牛中文入门课学员顾南的头像照片" loading="lazy" width="200" height="200">
+          <div>
+            <blockquote>“零基础开始其实很紧张，但入门课的节奏很适合我。发音纠正很耐心，作业量也合理，三周后我就能做简单的自我介绍了。”</blockquote>
+            <cite>顾南 · 中文入门课学员</cite>
+            <div class="voice-actions">
+              <button class="icon-btn comment-btn" type="button" aria-expanded="false">展开点评</button>
+            </div>
+            <div class="voice-comment">教师点评：发音基础扎实，继续保持跟读习惯，下一阶段可增加日常问答练习。</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于老牛中文的常见疑问</h2>
+        <p class="lead">关于课程安排、学习节奏与反馈方式，这里集中回答学习者最关心的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">零基础可以报名老牛中文吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。老牛中文的入门课从发音与高频短句开始，教师会根据测评结果调整节奏，帮助学习者在第一周就建立开口习惯。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">课程是直播还是录播？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>老牛中文以直播互动课为主，配合课后录播复习与练习材料。直播课便于即时纠错，录播方便按自己的时间反复回看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何选择适合自己的课程方向？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议先完成一次短测评，说明学习目标与可用时间。老牛中文会结合水平与场景需求给出组合建议，也可先试听再决定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">作业和反馈的频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>每节课后都有对应练习，教师在学习周期内集中批改并给出修改建议。写作类作业会逐段标注，口语类以录音或现场表达形式反馈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">学习进度能否调整？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。老牛中文会在阶段节点进行复盘，若时间或目标变化，可调整课程节奏或更换侧重方向，避免因进度不匹配而中断学习。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2 id="contact-title">从一次测评开始了解老牛中文</h2>
+          <p>留下你的学习目标与可用时间，老牛中文会给出阶段建议与课程组合方案。也可以先收藏本页，方便随时回来查看课程资讯。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <button class="btn btn-primary" id="shareBtn" type="button">分享页面</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>老牛中文</h3>
+        <p style="font-size:.9rem;color:#bcd2d7;margin-bottom:.6rem">中文学习与文化传播品牌，以系统课程与长期陪伴，帮助学习者在真实语境中稳步前进。</p>
+        <p style="font-size:.82rem;color:#93aeb5;margin:0">本站内容用于品牌展示与学习资讯，具体课程安排以实际咨询为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#courses">课程体系</a></li>
+          <li><a href="#path">学习路线</a></li>
+          <li><a href="#voices">学员声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li>老牛中文 · 中文学习</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2016–2026 老牛中文 版权所有</span>
+      <span>中文学习 · 文化传播 · 长期陪伴</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 课程搜索 + 标签筛选 */
+  var searchInput = document.getElementById('courseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.course-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    var countEl = btn.querySelector('.like-count');
+    var heart = btn.querySelector('.heart');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      heart.textContent = liked ? '♥' : '♡';
+      if(liked) showToast('已为这门课程点赞');
+    });
+  });
+
+  /* 评论展开 */
+  Array.prototype.forEach.call(document.querySelectorAll('.comment-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.voice-card');
+      var box = card.querySelector('.voice-comment');
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起点评' : '展开点评';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var answer = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      } else {
+        answer.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('请复制浏览器地址栏链接进行分享');
+      });
+    } else {
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        legacyCopy(url) ? done() : fail();
+      });
+    } else {
+      legacyCopy(url) ? done() : fail();
+    }
+  });
+  function legacyCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    }catch(e){ return false; }
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
